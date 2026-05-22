@@ -1,0 +1,804 @@
+@import url("https://fonts.cdnfonts.com/css/roslindale");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: antiquewhite;
+  line-height: 1;
+  overflow-x: hidden;
+}
+
+.hero-container {
+  width: 100vw;
+  height: 100dvh;
+  padding: 0.5rem;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  border-radius: 2rem;
+  overflow: hidden;
+}
+
+.hero video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+nav {
+  position: relative;
+  width: 100%;
+  height: fit-content;
+  padding: 1rem;
+}
+
+.nav-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-left-circle {
+  content: "";
+  height: 60px;
+  aspect-ratio: 1/1;
+  border-radius: 2em;
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.nav-circles {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.circle {
+  content: "";
+  height: 4px;
+  width: 4px;
+  aspect-ratio: 1/1;
+  background-color: black;
+  border-radius: 2em;
+}
+
+.nav-left span a {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  text-decoration: none;
+  color: black;
+}
+
+.nav-logo h1 {
+  font-family: "Roslindale", serif;
+  font-size: 3vw;
+  font-weight: 400;
+  transform: translateX(20px);
+  color: rgb(25, 25, 25);
+}
+
+.nav-right {
+  display: flex;
+  flex-direction: row;
+}
+
+.nav-right button:nth-child(1) {
+  border: none;
+  border-radius: 30em;
+  padding: 1em 4em;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  background-color: white;
+}
+
+.nav-right button:nth-child(2) {
+  border: none;
+  border-radius: 30em;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-items: center;
+  background-color: #ff5d6a;
+}
+
+.hero-content {
+  position: absolute;
+  width: 100%;
+  height: fit-content;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 2rem;
+}
+
+.hero-content-stack {
+  width: 20vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+}
+
+.hero-content-stack h3 {
+  font-family: "Roslindale", serif;
+  font-size: 2vw;
+  font-weight: 400;
+  color: white;
+  line-height: 3vw;
+}
+
+.hero-content h1 {
+  width: 40vw;
+  font-family: "Roslindale", serif;
+  font-weight: 800;
+  font-size: 6vw;
+  letter-spacing: -2px;
+  line-height: 1;
+  color: white;
+}
+
+.hero-content-stack button {
+  width: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30rem;
+  border: none;
+  padding: 0.2rem;
+}
+
+.hero-content-stack button span {
+  flex: 1;
+  font-size: 1rem;
+}
+
+.hero-content-stack button .hero-content-stack-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+  width: fit-content;
+  padding: 1rem;
+  background-color: rgb(225, 176, 237);
+  border-radius: 30em;
+}
+
+section {
+  position: relative;
+}
+
+.explore {
+  position: relative;
+  width: 100%;
+  height: 70dvh;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.explore-top {
+  position: relative;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  height: 20px;
+  width: fit-content;
+  padding: 1rem;
+  background-color: #f198bd;
+}
+
+.explore-middle {
+  position: relative;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  font-family: "Roslindale", serif;
+  font-weight: 300;
+  font-size: 3.8vw;
+  letter-spacing: -2px;
+  width: 10vw;
+}
+
+.image-grid {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-grid-container {
+  position: relative;
+  width: 60%;
+  padding: 8vw;
+  transform: translateY(-60px);
+}
+
+.primary-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: visible;
+}
+
+.primary-image-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 2vw;
+  overflow: hidden;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.secondary-image {
+  position: absolute;
+  top: 42%;
+  left: -10%;
+  width: 20%;
+  height: auto;
+  aspect-ratio: 1/1;
+  border-radius: 2vw;
+  overflow: hidden;
+}
+
+.tertiary-image {
+  position: absolute;
+  top: 94%;
+  left: 50%;
+  width: 16%;
+  height: auto;
+  aspect-ratio: 1/1;
+  border-radius: 2vw;
+  overflow: hidden;
+}
+
+.fourth-image {
+  position: absolute;
+  top: 10%;
+  left: 94%;
+  width: 14%;
+  height: auto;
+  aspect-ratio: 1/1;
+  border-radius: 2vw;
+  overflow: hidden;
+}
+
+.banner {
+  position: relative;
+  width: 100%;
+  height: fit-content;
+  margin-top: 100px;
+  overflow: hidden;
+}
+
+.banner-wrapper {
+  position: relative;
+  width: max-content;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  animation: bannerScroll 16s linear infinite;
+}
+
+.banner-interior {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-shrink: 0;
+}
+
+.banner-interior h1 {
+  font-family: "Roslindale", serif;
+  font-size: 5.4vw;
+  font-weight: 800;
+}
+
+.banner-image-wrapper {
+  width: 350px;
+  aspect-ratio: 1/1;
+}
+
+@keyframes bannerScroll {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.video-tiles {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  padding: 2rem;
+}
+
+.video-tiles-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 2rem;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.video-tiles-wrapper video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.video-tiles-content {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+.tiles-content-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tiles-content-left #top {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 1rem;
+  background-color: #f198bd;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+}
+
+.tiles-content-left h1 {
+  width: 40vw;
+  font-family: "Roslindale", serif;
+  font-weight: 800;
+  font-size: 6vw;
+  letter-spacing: -2px;
+  line-height: 1;
+  color: white;
+}
+
+.tiles-content-left .button-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.tiles-content-left .button-container span {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  background-color: #f198bd;
+}
+
+.tiles-content-right {
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+}
+
+.tiles-content-right button:nth-child(1) {
+  border: none;
+  border-radius: 30em;
+  padding: 1em 4em;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  background-color: white;
+}
+
+.tiles-content-right button:nth-child(2) {
+  border: none;
+  border-radius: 30em;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-items: center;
+  background-color: #ff5d6a;
+}
+
+.crossed-banners {
+  position: relative;
+  width: 100%;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 12rem 0;
+}
+
+.crossed-banner-wrapper {
+  width: 100%;
+  background-color: #fce2ff;
+  padding: 1rem 0;
+}
+
+.cb-banner-inner {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+.cb-banner-inner:nth-child(1) {
+  animation: crossedBannerRightLeft 10s linear infinite;
+}
+
+.cb-banner-inner:nth-child(3) {
+  animation: crossedBannerRightLeft 10s linear infinite;
+}
+
+.cb-banner-inner h1 {
+  font-family: "Roslindale", serif;
+  font-size: 5vw;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.cb-image-container {
+  width: 600px;
+  aspect-ratio: 1/1;
+}
+
+.crossed-banner-wrapper:nth-child(1) {
+  transform: rotate(2deg) scale(1.2);
+}
+
+.crossed-banner-wrapper:nth-child(2) {
+  background-color: #ff8282;
+  transform: rotate(-4deg) scale(1.1) translateY(-6px);
+}
+
+.crossed-banner-wrapper:nth-child(3) {
+  background-color: #c2e8ff;
+  transform: rotate(2deg) scale(1.3);
+}
+
+@keyframes crossedBannerRightLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.events-grid {
+  width: 100%;
+  height: fit-content;
+}
+
+.events-grid-wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 8rem 14rem;
+}
+
+.events-grid-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid black;
+  padding: 2rem 0;
+}
+
+.eg-item-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.eg-item-left h2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roslindale", serif;
+  font-weight: 300;
+  font-size: 3vw;
+  letter-spacing: -2px;
+}
+
+.eg-item-left-buttons {
+  display: flex;
+  flex-direction: row;
+}
+
+.eg-item-left-buttons span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  border-radius: 2rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.2vw;
+  font-weight: 400;
+  text-transform: uppercase;
+  padding: 1rem 2rem;
+}
+
+.eg-item-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eg-item-right-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  aspect-ratio: 1/1;
+  border: 1px solid black;
+  border-radius: 2em;
+}
+
+.wall-of-love {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  margin-bottom: 200px;
+}
+
+.wall-of-love-wrapper {
+  position: relative;
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(100px);
+}
+
+.wall-of-love-title {
+  font-family: "Roslindale", serif;
+  font-size: 16vw;
+  letter-spacing: -20px;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 1;
+  z-index: 0;
+  position: relative;
+}
+
+.wall-of-love-images {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.wall-of-love-images .image-card {
+  position: absolute;
+  pointer-events: all;
+  width: 22%;
+  aspect-ratio: 3/4;
+  background-color: rgb(255, 225, 255);
+  overflow: hidden;
+}
+
+.wall-of-love-images .image-card:nth-child(1) {
+  bottom: -30%;
+  left: 10%;
+  transform: rotate(-12deg);
+}
+
+.wall-of-love-images .image-card:nth-child(2) {
+  top: -30%;
+  right: -2%;
+  transform: rotate(8deg);
+}
+
+.wall-of-love-images .image-card:nth-child(3) {
+  top: -20%;
+  left: 8%;
+  transform: rotate(20deg);
+}
+
+.wall-of-love-images .image-card-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem;
+}
+
+.wall-of-love-images .image-card-wrapper img {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  object-fit: cover;
+}
+
+.wall-of-love-images .image-card-wrapper p {
+  font-family: "Inter", sans-serif;
+  font-size: 0.75vw;
+}
+
+.wall-of-love-buttons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: row;
+  gap: 0rem;
+}
+
+.wall-of-love-buttons button:nth-child(1) {
+  border: none;
+  border-radius: 30em;
+  padding: 1em 4em;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  background-color: white;
+}
+
+.wall-of-love-buttons button:nth-child(2) {
+  border: none;
+  border-radius: 30em;
+  padding: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff5d6a;
+}
+
+.text-blurb {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+}
+
+.text-blurb-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  padding: 4rem;
+}
+
+.text-blurb-copy {
+  position: relative;
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1;
+}
+
+.text-blurb-copy h4 {
+  font-family: "Roslindale", serif;
+  font-size: 3vw;
+  font-weight: 300;
+}
+
+.text-blurb-copy .span-image {
+  display: inline-block;
+  width: 5vw;
+  aspect-ratio: 1/1;
+  border-radius: 999px;
+  overflow: hidden;
+  vertical-align: middle;
+  margin: 0 0.3em;
+}
+
+.text-blurb-copy span img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: top;
+}
+
+.text-blurb-cta {
+  display: flex;
+  flex-direction: row;
+}
+
+.text-blurb-cta button:nth-child(1) {
+  border: none;
+  border-radius: 30em;
+  padding: 1em 4em;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  background-color: white;
+}
+
+.text-blurb-cta button:nth-child(2) {
+  border: none;
+  border-radius: 30em;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-items: center;
+  background-color: #ff5d6a;
+}
